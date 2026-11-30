@@ -32,8 +32,7 @@ VIDEO_HERE
 | **Best real run** | `raise` → `spelt` → `sheep`, **solved in 3 guesses** |
 | **Testing** | 28 GoogleTest tests I wrote, including randomized tests against `std::set` |
 | **Result** | 95 / 100 on the data-structure milestones; caught every buggy solution in the autograder |
-| **Time** | About 4 hr 45 min of active work over 3 days |
-
+| **Time** | About 9 hours of work over 3 days |
 ## 🧭 Overview
 
 I built a **set data structure from scratch**: a binary search tree where every node stores **parent, left, and right** pointers. It supports insert, lookup, deep copy, sorted iteration, and all three deletion cases.
