@@ -19,7 +19,7 @@
 ## 🎥 Demo
 
 <!-- Edit this README on GitHub, drag your .mp4 onto the line below, and GitHub embeds it automatically. Or paste an unlisted YouTube link. -->
-VIDEO_HERE
+[![Watch the demo](wordle_banner.png)](https://youtu.be/_mNv8rvpCHs)  ▶️ **[Watch the 1-minute demo on YouTube](https://youtu.be/_mNv8rvpCHs)**
 
 ---
 
